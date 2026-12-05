@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123b66">
+<title>CareerPath Tripura | Jobs & Exam Preparation</title>
+<style>
+:root{--navy:#123b66;--blue:#1769aa;--gold:#ffbf47;--ink:#172536;--muted:#637386;--bg:#f3f6fa;--white:#fff;--green:#13804a;--line:#e3eaf2}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+header{background:linear-gradient(120deg,#0d2e50,#1769aa);color:white;padding:18px 5% 30px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.brand{font-size:23px;font-weight:800}.brand span{color:var(--gold)}nav{display:flex;gap:8px;flex-wrap:wrap}nav a{color:white;text-decoration:none;padding:8px 11px;border-radius:8px;font-size:14px}nav a:hover{background:#ffffff25}
+.hero{max-width:1000px;margin:35px auto 10px}.hero h1{font-size:clamp(28px,5vw,46px);line-height:1.12;margin:0 0 12px}.hero p{max-width:680px;color:#e5effa;margin:0 0 20px}.search{display:flex;gap:8px;max-width:680px}.search input{flex:1;min-width:0;padding:14px;border:0;border-radius:9px;font-size:15px}.btn{border:0;border-radius:9px;padding:11px 16px;background:var(--gold);color:#222;font-weight:700;cursor:pointer}.btn.blue{background:var(--blue);color:white}.btn.light{background:#eaf2fa;color:var(--navy)}
+main{max-width:1100px;margin:25px auto;padding:0 16px}.notice{background:#fff7df;border:1px solid #f4d98c;padding:12px 15px;border-radius:10px;font-size:13px;color:#654b12;margin-bottom:20px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}.stat,.card,.panel{background:white;border:1px solid var(--line);border-radius:13px;padding:17px;box-shadow:0 3px 12px #173a5b08}.stat strong{display:block;font-size:23px;color:var(--navy)}.stat span{font-size:13px;color:var(--muted)}
+.section{margin:28px 0}.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:13px}.section h2{font-size:22px;margin:0;color:var(--navy)}.muted{color:var(--muted);font-size:13px}
+.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0}.tab{border:1px solid #cbd8e6;background:white;color:var(--navy);padding:9px 13px;border-radius:20px;cursor:pointer;font-weight:700}.tab.active{background:var(--navy);color:white;border-color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.job-title{font-size:17px;font-weight:700;margin:0 0 5px}.tag{display:inline-block;background:#eaf2fa;color:#14558b;padding:4px 8px;border-radius:20px;font-size:11px;font-weight:700;margin:3px 4px 7px 0}.job-meta{font-size:13px;color:var(--muted);margin:5px 0 12px}.actions{display:flex;gap:8px;flex-wrap:wrap}.actions a{display:inline-block;text-decoration:none}
+input,select{font:inherit}.filters{display:flex;gap:8px;flex-wrap:wrap}.filters input,.filters select{padding:10px;border:1px solid #cbd8e6;border-radius:8px;background:white}
+.quizbox{background:white;border:1px solid var(--line);border-radius:13px;padding:18px}.question{font-weight:700;font-size:17px;margin:8px 0 13px}.option{display:block;padding:10px 12px;border:1px solid var(--line);border-radius:8px;margin:8px 0;cursor:pointer}.option:hover{background:#f2f7fc}.option input{margin-right:8px}.feedback{font-weight:700;margin:12px 0}.hidden{display:none!important}
+.resource-list{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.resource{background:white;border:1px solid var(--line);padding:15px;border-radius:11px}.resource a{color:var(--blue);font-weight:700;text-decoration:none}
+footer{background:#102d4b;color:#dce8f5;padding:25px 5%;margin-top:35px;font-size:13px}footer a{color:#fff}
+@media(max-width:700px){.grid,.resource-list{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.search{flex-direction:column}.search .btn{width:100%}.top{align-items:flex-start}}
+</style>
+</head>
+<body>
+<header>
+ <div class="top">
+  <div class="brand">CareerPath <span>Tripura</span></div>
+  <nav><a href="#jobs">Jobs</a><a href="#practice">Mock Test</a><a href="#updates">Current Affairs</a><a href="#results">Results</a><a href="#resources">Resources</a></nav>
+ </div>
+ <div class="hero">
+  <h1>Find opportunities.<br>Prepare with confidence.</h1>
+  <p>Government and private job information, exam practice, current-affairs revision and result links — in one simple place.</p>
+  <div class="search"><input id="heroSearch" placeholder="Search jobs, exams or departments..." aria-label="Search"><button class="btn" onclick="searchJobs()">Search opportunities</button></div>
+ </div>
+</header>
+<main>
+ <div class="notice"><b>Important:</b> This is a starter website. Vacancy cards below are examples, not confirmed live openings. Always verify eligibility, dates, fees and notices on the official recruitment website before applying. Never pay an agent for a job.</div>
+ <div class="stats">
+  <div class="stat"><strong>Jobs</strong><span>Government & private opportunities</span></div>
+  <div class="stat"><strong>Practice</strong><span>Interactive sample mock test</span></div>
+  <div class="stat"><strong>Updates</strong><span>Official notice and result links</span></div>
+ </div>
+
+ <section class="section" id="jobs">
+  <div class="section-head"><div><h2>Latest Job Opportunities</h2><div class="muted">Sample listings — replace with verified notifications</div></div></div>
+  <div class="filters">
+   <input id="jobSearch" placeholder="Search by job or department" oninput="renderJobs()">
+   <select id="jobType" onchange="renderJobs()"><option value="All">All job types</option><option>Government</option><option>Private</option></select>
+   <select id="jobRegion" onchange="renderJobs()"><option value="All">All locations</option><option>Tripura</option><option>India</option></select>
+  </div>
+  <div class="grid" id="jobList" style="margin-top:13px"></div>
+ </section>
+
+ <section class="section" id="practice">
+  <div class="section-head"><div><h2>Practice Mock Test</h2><div class="muted">Sample questions: GK, reasoning and mathematics</div></div><span class="tag">10 marks</span></div>
+  <div class="quizbox">
+   <div class="muted" id="progress">Question 1 of 10</div>
+   <div class="question" id="questionText"></div>
+   <div id="options"></div>
+   <div class="feedback" id="feedback" aria-live="polite"></div>
+   <div class="actions"><button class="btn blue" id="nextBtn" onclick="nextQuestion()">Next question</button><button class="btn light" onclick="restartQuiz()">Restart test</button></div>
+   <div id="resultBox" class="hidden"></div>
+  </div>
+ </section>
+
+ <section class="section" id="updates">
+  <h2>Current Affairs & Study Updates</h2>
+  <p class="muted">Use trusted sources and check the publication date. This section does not invent today's news.</p>
+  <div class="resource-list">
+   <div class="resource"><b>Daily revision</b><p class="muted">Write 5 important national and international updates each day.</p><a href="https://www.pib.gov.in/" target="_blank" rel="noopener">Press Information Bureau ↗</a></div>
+   <div class="resource"><b>Tripura updates</b><p class="muted">Check official state government announcements.</p><a href="https://tripura.gov.in/" target="_blank" rel="noopener">Tripura Government ↗</a></div>
+   <div class="resource"><b>Employment news</b><p class="muted">Look for recruitment notices and employment information.</p><a href="https://employmentnews.gov.in/" target="_blank" rel="noopener">Employment News ↗</a></div>
+  </div>
+ </section>
+
+ <section class="section" id="results">
+  <h2>Recruitment Notices & Results</h2>
+  <p class="muted">Check the official recruitment authority for admit cards, answer keys, results and corrigenda.</p>
+  <div class="resource-list">
+   <div class="resource"><b>Tripura Public Service Commission</b><p class="muted">State recruitment notices and results.</p><a href="https://tpsc.tripura.gov.in/" target="_blank" rel="noopener">Official TPSC website ↗</a></div>
+   <div class="resource"><b>Tripura High Court</b><p class="muted">Court recruitment notices and updates.</p><a href="https://thc.nic.in/" target="_blank" rel="noopener">Official High Court website ↗</a></div>
+   <div class="resource"><b>Staff Selection Commission</b><p class="muted">Central government recruitment and results.</p><a href="https://ssc.gov.in/" target="_blank" rel="noopener">Official SSC website ↗</a></div>
+  </div>
+ </section>
+
+ <section class="section" id="resources">
+  <h2>Useful Official Resources</h2>
+  <div class="resource-list">
+   <div class="resource"><b>National Career Service</b><p class="muted">Employment services and career support.</p><a href="https://www.ncs.gov.in/" target="_blank" rel="noopener">Visit NCS ↗</a></div>
+   <div class="resource"><b>Union Public Service Commission</b><p class="muted">Civil services and other central examinations.</p><a href="https://upsc.gov.in/" target="_blank" rel="noopener">Visit UPSC ↗</a></div>
+   <div class="resource"><b>India.gov.in</b><p class="muted">Government services and official information.</p><a href="https://www.india.gov.in/" target="_blank" rel="noopener">Visit India.gov.in ↗</a></div>
+  </div>
+ </section>
+</main>
+<footer>
+ <b>CareerPath Tripura</b><br>
+ Educational and job-information starter website. It is not a government website and is not affiliated with any recruitment authority. Verify every notification on the official website before taking action.
+</footer>
+<script>
+const jobs = [
+ {title:"Group D / Multi-Tasking Staff — Example",dept:"State and central departments",type:"Government",region:"Tripura",detail:"Illustrative listing only • Check official notification for eligibility and dates",url:"https://thc.nic.in/"},
+ {title:"Clerical / Office Assistant — Example",dept:"Public and private offices",type:"Private",region:"Tripura",detail:"Illustrative listing only • Confirm employer and terms directly",url:"https://www.ncs.gov.in/"},
+ {title:"SSC Recruitment — Official portal",dept:"Staff Selection Commission",type:"Government",region:"India",detail:"Visit SSC for current examination notifications",url:"https://ssc.gov.in/"},
+ {title:"UPSC Recruitment — Official portal",dept:"Union Public Service Commission",type:"Government",region:"India",detail:"Visit UPSC for current examination notifications",url:"https://upsc.gov.in/"},
+ {title:"State Public Service Recruitment — Official portal",dept:"Tripura Public Service Commission",type:"Government",region:"Tripura",detail:"Check TPSC for current advertisements",url:"https://tpsc.tripura.gov.in/"}
+];
+function renderJobs(){
+ const q=(document.getElementById('jobSearch').value||document.getElementById('heroSearch').value).toLowerCase();
+ const type=document.getElementById('jobType').value, region=document.getElementById('jobRegion').value;
+ const filtered=jobs.filter(j=>(type==='All'||j.type===type)&&(region==='All'||j.region===region)&&(j.title+' '+j.dept+' '+j.detail).toLowerCase().includes(q));
+ document.getElementById('jobList').innerHTML=filtered.length?filtered.map(j=>`<article class="card"><div class="job-title">${j.title}</div><span class="tag">${j.type}</span><span class="tag">${j.region}</span><div class="job-meta">${j.dept}<br>${j.detail}</div><div class="actions"><a class="btn blue" href="${j.url}" target="_blank" rel="noopener">Official information ↗</a></div></article>`).join(''):'<div class="card">No matching listings. Try another search.</div>';
+}
+function searchJobs(){document.getElementById('jobSearch').value=document.getElementById('heroSearch').value;document.getElementById('jobs').scrollIntoView({behavior:'smooth'});renderJobs()}
+const quiz=[
+ {q:"What is the capital of Tripura?",o:["Agartala","Udaipur","Dharmanagar","Kailashahar"],a:0,e:"Agartala is the capital of Tripura."},
+ {q:"Which is the largest planet in our solar system?",o:["Earth","Mars","Jupiter","Venus"],a:2,e:"Jupiter is the largest planet."},
+ {q:"Find the next number: 2, 4, 8, 16, __",o:["18","24","32","30"],a:2,e:"Each number is multiplied by 2."},
+ {q:"What is 25% of 200?",o:["25","40","50","75"],a:2,e:"25% of 200 = 50."},
+ {q:"Which organ pumps blood in the human body?",o:["Lungs","Heart","Kidney","Brain"],a:1,e:"The heart pumps blood."},
+ {q:"If CAT is coded as DBU (each letter +1), DOG is coded as:",o:["EPH","CNE","FQI","EOG"],a:0,e:"D→E, O→P, G→H."},
+ {q:"What is the national animal of India?",o:["Lion","Elephant","Bengal tiger","Leopard"],a:2,e:"The Bengal tiger is India's national animal."},
+ {q:"A person travels 60 km in 2 hours. What is the average speed?",o:["20 km/h","30 km/h","40 km/h","60 km/h"],a:1,e:"Speed = distance ÷ time = 60 ÷ 2 = 30 km/h."},
+ {q:"Which gas do plants absorb during photosynthesis?",o:["Oxygen","Nitrogen","Carbon dioxide","Hydrogen"],a:2,e:"Plants absorb carbon dioxide."},
+ {q:"Choose the opposite of 'Ancient'.",o:["Old","Modern","Historic","Early"],a:1,e:"Modern is the opposite of ancient."}
+];
+let idx=0,score=0,chosen=null,answered=false;
+function loadQuestion(){
+ const q=quiz[idx];chosen=null;answered=false;
+ document.getElementById('progress').textContent=`Question ${idx+1} of ${quiz.length}`;
+ document.getElementById('questionText').textContent=q.q;
+ document.getElementById('options').innerHTML=q.o.map((v,i)=>`<label class="option"><input type="radio" name="answer" value="${i}"> ${v}</label>`).join('');
+ document.getElementById('feedback').textContent='';
+ document.getElementById('nextBtn').textContent=idx===quiz.length-1?'Finish test':'Next question';
+ document.getElementById('resultBox').classList.add('hidden');
+}
+function nextQuestion(){
+ if(!answered){
+  const selected=document.querySelector('input[name="answer"]:checked');
+  if(!selected){document.getElementById('feedback').textContent='Please select an answer first.';return}
+  chosen=Number(selected.value);answered=true;
+  if(chosen===quiz[idx].a)score++;
+  document.getElementById('feedback').textContent=(chosen===quiz[idx].a?'Correct! ':'Not quite. ')+quiz[idx].e;
+  document.querySelectorAll('input[name="answer"]').forEach(x=>x.disabled=true);
+  document.getElementById('nextBtn').textContent=idx===quiz.length-1?'Show result':'Continue';
+  return;
+ }
+ if(idx<quiz.length-1){idx++;loadQuestion()}else{
+  document.getElementById('questionText').textContent='Test completed!';
+  document.getElementById('options').innerHTML='';
+  document.getElementById('feedback').textContent='';
+  document.getElementById('progress').textContent='Your result';
+  document.getElementById('resultBox').classList.remove('hidden');
+  document.getElementById('resultBox').innerHTML=`<h3>Your score: ${score} / ${quiz.length}</h3><p>${score>=8?'Excellent work!':score>=5?'Good effort. Keep practising!':'Keep learning and try again.'}</p>`;
+  document.getElementById('nextBtn').classList.add('hidden');
+ }
+}
+function restartQuiz(){idx=0;score=0;document.getElementById('nextBtn').classList.remove('hidden');loadQuestion()}
+renderJobs();loadQuestion();
+</script>
+</body>
+</html>
